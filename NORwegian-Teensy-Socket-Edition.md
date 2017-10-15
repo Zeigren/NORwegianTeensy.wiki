@@ -8,8 +8,8 @@ Comes installed with:
 * Your choice of either pin headers or a screw terminal block for external power
 
 Requires:
-*Teensy++ 2.0
-*External 3.3V DC Power Supply
+* Teensy++ 2.0
+* External 3.3V DC Power Supply
 
 ## Powering the NORwegian Teensy Socket Edition
 The 5V pin on the Teensy++ 2.0 is not connected to anything on the Socket Edition, so the Teensy++ 2.0 has to be powered over USB. In order to do this the 5v line needs to be cut on the bottom of the Teensy++ 2.0. Then a MCP1825 voltage regulator needs to be soldered to the Teensy++ 2.0.
