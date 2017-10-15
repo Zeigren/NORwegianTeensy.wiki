@@ -1,7 +1,11 @@
 ![With Teensy++ 2.0 installed](https://i.imgur.com/OxOtkvV.jpg)
 
+Currently for sale on the AssemblerGames Marketplace
+https://www.assemblergames.com/threads/norwegian-teensy-nand-nor-reader-writer-ps3-downgrading.67027/
+
 # Board Info
 NORwegian Teensy Socket Edition
+
 
 Comes installed with:
 * TSOP48 ZIF Socket for NANDs
