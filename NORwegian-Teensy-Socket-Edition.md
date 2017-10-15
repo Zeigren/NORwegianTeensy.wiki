@@ -12,13 +12,19 @@ Requires:
 * External 3.3V DC Power Supply
 
 ## Using the NORwegian Teensy Socket Edition
-Since these are sockets and not clips the NAND or NOR has to be desoldered and put into the socket. If you're not super confident in soldering very small things (each pin is only 0.20mm/0.008in thick) this is not the edition for you. 
+Since these are sockets and not clips the NAND or NOR has to be desoldered and put into the socket. If you're not super confident in soldering very small things (each pin is only 0.20mm/0.008in thick) this is not the edition for you.
+
+On the Teensy++ 2.0 these pins are not connected to anything on the Socket Edition: B7, ALE, R, GND(pin next to R), +5V, and the three pins for the reset button. 
+
+So you don't need to connect those to the Socket Edition. However I left the holes for all of those on the Socket Edition (except for the three for the reset button), so if you already have pin headers on your Teensy++ 2.0 you don't have to remove them.
+
+On the Teensy++ 2.0 the holes for E4 and E5 are smaller than standard pin header size, so a bit of wire or a smaller pin will need to be used to make a connection to the Socket Edition. I usually use cut off leads from caps or resistors.
 
 In order to insert the NAND or NOR you have to push down on the top of the socket to retract the top pins. Then place the NAND or NOR in with the dot lined up with the 1 on the circuit board.
 
 For NOR use NORway, for NAND use NANDway SBE (Signal Booster Edition).
 
-See the PS3 Downgrading wiki page for more info on using NANDway and NORway.
+See the PS3 Downgrading wiki page for more info on NANDway and NORway.
 
 ## Powering the NORwegian Teensy Socket Edition
 The 5V pin on the Teensy++ 2.0 is not connected to anything on the Socket Edition, so the Teensy++ 2.0 has to be powered over USB. In order to do this the 5v line needs to be cut on the bottom of the Teensy++ 2.0. Then a MCP1825 voltage regulator needs to be soldered to the Teensy++ 2.0.
