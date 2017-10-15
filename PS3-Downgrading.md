@@ -2,6 +2,7 @@
 
 ## baileyscream Ultimate Downgrade Guide
 NORway Guide http://www.ps3hax.net/showthread.php?p=387777#post387777
+
 NANDway Guide http://www.ps3hax.net/showthread.php?p=387785#post387785
 
 # Info
