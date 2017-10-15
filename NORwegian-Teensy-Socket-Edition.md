@@ -32,6 +32,7 @@ On the Teensy++ 2.0 the holes for E4 and E5 are smaller than standard pin header
 In order to insert the NAND or NOR you have to push down on the top of the socket to retract the top pins. Then place the NAND or NOR in with the dot lined up with the 1 on the circuit board.
 
 ![Like this](https://i.imgur.com/E8PbUZi.jpg)
+Like this
 
 For NOR use NORway, for NAND use NANDway SBE (Signal Booster Edition).
 
@@ -77,9 +78,12 @@ NAND uses this pinout for NANDway SBE (Signal Booster Edition).
 
 However there is no actual "signal boosting" on this board , there is only one connection each for WE, ALE, CLE, and RE. The signals don't really need to be boosted when there is such a short direct connection between the Teensy++ 2.0 and the NAND. 0.1uF capacitors connected to pins 12+13 and 36+37.
 
-#Photos
+# Photos
 ![Bare Board Top](https://i.imgur.com/JpjX1oX.jpg)
+Bare Board Top
 
 ![Top With Sockets and Teensy++ 2.0](https://i.imgur.com/Y73uqSJ.jpg)
+Top With Sockets and Teensy++ 2.0
 
 ![Bottom with Sockets Installed](https://i.imgur.com/MdSOWkf.jpg)
+Bottom with Sockets Installed
