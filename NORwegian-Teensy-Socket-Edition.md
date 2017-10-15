@@ -30,7 +30,7 @@ See the PS3 Downgrading wiki page for more info on NANDway and NORway.
 The 5V pin on the Teensy++ 2.0 is not connected to anything on the Socket Edition, so the Teensy++ 2.0 has to be powered over USB. In order to do this the 5v line needs to be cut on the bottom of the Teensy++ 2.0. Then a MCP1825 voltage regulator needs to be soldered to the Teensy++ 2.0.
 
 ### NANDs
-When reading and writing to NANDs often times an external power supply isn't necessary.
+When reading and writing to NANDs often times an external 3.3V DC power supply isn't necessary.
 
 ### NORs
 An external 3.3V DC power supply is required for reading and writing NORs.
