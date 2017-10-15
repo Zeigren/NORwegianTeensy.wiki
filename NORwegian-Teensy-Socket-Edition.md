@@ -50,10 +50,12 @@ If the chip is recognized but your dumps don't match up or have lots of errors I
 
 NOR uses this pinout
 
+![](https://i.imgur.com/Zx64QzN.gif)
 
+Exception being that there is a 0.1uF capacitor connected to pins 29+33 and 43+52.
 
 NAND uses this pinout for NANDway SBE (Signal Booster Edition). 
 
+![](https://i.imgur.com/hodHGCp.jpg)
 
-
-However there is no actual "signal boosting" on this board , there is only one connection each for WE, ALE, CLE, and RE. The signals don't really need to be boosted when there is such a short direct connection between the Teensy++ 2.0 and the NAND.
+However there is no actual "signal boosting" on this board , there is only one connection each for WE, ALE, CLE, and RE. The signals don't really need to be boosted when there is such a short direct connection between the Teensy++ 2.0 and the NAND. 0.1uF capacitors connected to pins 12+13 and 36+37.
